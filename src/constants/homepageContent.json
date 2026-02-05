@@ -1,0 +1,216 @@
+{
+  "heroBanner": {
+    "header": "The Standard of Sports Analytics.",
+    "subtitle": "Research & Insights trained on millions of data points. Powered by next-gen AI.",
+    "maven": [
+      {
+        "order": 1,
+        "prompt": "What are the longest on-base streaks for a player on the Cubs that is 25 years old or younger?",
+        "llmAnswer": "The longest on-base streaks for Cubs players 25 or younger (at start of streak) are 43 games, achieved by both Jerome Walton and Starlin Castro. Woody English had a 34-game streak, followed by Andre Thornton with 33 games.",
+        "table": {
+          "title": "Sample Data",
+          "data": [
+            { "name": "Lorem Ipsum", "score": 123, "rating": 45 },
+            { "name": "Dolor Sit", "score": 456, "rating": 67 },
+            { "name": "Amet Consectetur", "score": 789, "rating": 89 },
+            { "name": "Adipiscing Elit", "score": 234, "rating": 12 },
+            { "name": "Sed Do Eiusmod", "score": 567, "rating": 34 }
+          ]
+        }
+      },
+      {
+        "order": 2,
+        "prompt": "Who was the Twins' top player in 2024 and how did they impact their team's offensive production? Can you give me a one sentence broadcast quality insight about them?",
+        "llmAnswer": "Carlos Correa was the Twins' top player in 2024 with 4.3 WAR, slashing .310/.388/.517 with 14 HR and 54 RBI while accounting for 7.7% of the team's home runs and RBIs.",
+        "table": {
+          "title": "Player Stats",
+          "data": [
+            { "player": "Mike Trout", "hr": 41, "rbi": 104, "avg": 0.291 },
+            { "player": "Shohei Ohtani", "hr": 44, "rbi": 95, "avg": 0.304 },
+            { "player": "Aaron Judge", "hr": 37, "rbi": 75, "avg": 0.267 },
+            { "player": "Mookie Betts", "hr": 39, "rbi": 107, "avg": 0.307 },
+            { "player": "Freddie Freeman", "hr": 29, "rbi": 102, "avg": 0.331 }
+          ]
+        }
+      },
+      {
+        "order": 3,
+        "prompt": "Which team had the longest streak of games with 20 3-point shots made last season??",
+        "llmAnswer": "The Cleveland Cavaliers had the longest streak of games with 20+ three-pointers made last season, with 4 consecutive games from 12/20/2024 to 12/27/2024.",
+        "table": {
+          "title": "Team Rankings",
+          "data": [
+            { "team": "Dodgers", "wins": 100, "losses": 62, "pct": 0.617 },
+            { "team": "Yankees", "wins": 99, "losses": 63, "pct": 0.611 },
+            { "team": "Guardians", "wins": 92, "losses": 70, "pct": 0.568 },
+            { "team": "Phillies", "wins": 90, "losses": 72, "pct": 0.556 },
+            { "team": "Astros", "wins": 89, "losses": 73, "pct": 0.549 }
+          ]
+        }
+      }
+    ]
+  },
+  "leaguesRow": {
+    "header": "Data from all the major leagues",
+    "leagues": [
+      { "order": 1, "name": "NBA", "logoURL": "" },
+      { "order": 2, "name": "NFL", "logoURL": "" },
+      { "order": 3, "name": "MLB", "logoURL": "" },
+      { "order": 4, "name": "WNBA", "logoURL": "" },
+      { "order": 5, "name": "NHL", "logoURL": "" },
+      { "order": 6, "name": "League", "logoURL": "" }
+    ]
+  },
+  "compareToCompetitorsSection": {
+    "mavenLabel": "Maven",
+    "otherLabel": "Other GPTs",
+    "header": "Built for Reliability, Not Just General Chat",
+    "subtitle": "Engineered for precision. Rooted in depth. Driven by advanced sports analytics.",
+    "items": [
+      {
+        "order": 1,
+        "maven": {
+          "title": "Answers Complex Stat Queries",
+          "description": "Deep-tier sports data allows Maven to answer nuanced queries that require multi-layer logic—not just simple lookups"
+        },
+        "other": {
+          "title": "Don't Have Depth of Historic Data",
+          "description": "Often limited to surface-level facts or basic season totals without the ability to connect historical trends"
+        }
+      },
+      {
+        "order": 2,
+        "maven": {
+          "title": "Proprietary and Official Stats Data",
+          "description": "Maven ingest official feeds from all major leagues and created specialized systems to capture live, play-by-play game data."
+        },
+        "other": {
+          "title": "Gets their sports data from the internet",
+          "description": "Relies on broad web-crawls that often utilizes consumer data or other unofficial game sources."
+        }
+      },
+      {
+        "order": 3,
+        "maven": {
+          "title": "Answers Real-Time Game Statistics",
+          "description": "Maven tracks the action as it happens, providing instant analysis on live games and other real-time storytelling"
+        },
+        "other": {
+          "title": "Can only give you games that are completed",
+          "description": "Other models have knowledge cutoff and that only convey games that are completed and have articles written about them."
+        }
+      },
+      {
+        "order": 4,
+        "maven": {
+          "title": "No AI Hallucinations",
+          "description": "Our architecture forces the LLM to ground every answer in hard statistics. If the data doesn't exist, we don't invent it."
+        },
+        "other": {
+          "title": "They are not sure if their AI Hallucinates",
+          "description": "Optimized for casual engagement, leading to 'hallucinations' and guessed statistics when verified data is unavailable."
+        }
+      }
+    ]
+  },
+  "productUISection": {
+    "header": "Purpose-Built for Your Needs. Easy to use Web App",
+    "subtitle": "Experience the full depth of Maven's sports-specific AI through a clean, easy-to-use interface built for your use cases.",
+    "imgURL": "maven-ui-in_shape"
+  },
+  "testimonialsSection": {
+    "header": "Real users, real value",
+    "testimonials": [
+      {
+        "quote": "Sed eu consectetur justo, nec mattis mauris. Curabitur tellus ligula, placerat eleifend ex nec, feugiat feugiat tortor. Sed ut orci eleifend felis dictum porttitor. Curabitur ex tellus, commodo eget urna eget, rutrum vestibulum ex.",
+        "name": "John Doe",
+        "company": "Big Sport Betting Co."
+      },
+      {
+        "quote": "Hut viverra eros vel dui gravida placerat. Sed id ante ligula. Donec finibus nibh non turpis fringilla euismod. Quisque sem nisi, accumsan aliquet arcu ut, cursus dignissim lacus.",
+        "name": "Maggie Smith",
+        "company": "Gorilla Network"
+      }
+    ]
+  },
+  "productAPISection": {
+    "header": "AI Researcher at Scale with Maven API/MCP",
+    "subtitle": "Plug into industry-leading sports intelligence directly into your product stack",
+    "imgURL": "maven-api-image_in_shape"
+  },
+  "productUIUsers": {
+    "segments": [
+      {
+        "order": 1,
+        "tabName": "Researcher",
+        "title": "Researchers",
+        "subheading": "A new paradigm in speed to get Insight and storylines",
+        "paragraphs": [
+          "Eliminate the monotony and time wasted setting up tabular data tables.",
+          "Instead of manually searching game logs, ask: 'List all players who averaged 20/5/5 in their first 10 games after an ACL surgery.'",
+          "Content Generation: Drafts game notes and written content based on the statistics you want."
+        ]
+      },
+      {
+        "order": 2,
+        "tabName": "Content Creator",
+        "title": "Content Creators",
+        "subheading": "Lorem ipsum dolor sit amet, consectetur adipiscing elit.",
+        "paragraphs": [
+          "Lorem ipsum dolor sit amet, consectetur adipiscing elit.",
+          "Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.",
+          "Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris."
+        ]
+      },
+      {
+        "order": 3,
+        "tabName": "Broadcaster Group",
+        "title": "Broadcaster Group",
+        "subheading": "Lorem ipsum dolor sit amet, consectetur adipiscing elit.",
+        "paragraphs": [
+          "Lorem ipsum dolor sit amet, consectetur adipiscing elit.",
+          "Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.",
+          "Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris."
+        ]
+      }
+    ]
+  },
+  "productAPIUsecasesSection": {
+    "useCases": [
+      {
+        "id": "chat",
+        "shape": "circle",
+        "title": "Power your own chat experience",
+        "description": "Utilize the Maven MCP to ground your existing AI agents in verified, modern-era sports data. Build conversational interfaces that your users can actually trust for accuracy."
+      },
+      {
+        "id": "search",
+        "shape": "tallRect",
+        "title": "Next-Gen Search & Discovery",
+        "description": "Enable natural-language search on your platform. Let users uncover nuanced insights and complex stats through a refined, data-driven engine."
+      },
+      {
+        "id": "automate",
+        "shape": "wideRect",
+        "title": "Automate Content Creation",
+        "description": "Transform raw sports data into ready-to-use editorial content, social posts, or internal reports."
+      },
+      {
+        "id": "betting",
+        "shape": "tallRect",
+        "title": "Enhance your Betting Products",
+        "description": "Feed your models with verified historical trends and real-time situational data."
+      },
+      {
+        "id": "whitelabel",
+        "shape": "triangle",
+        "title": "Whitelabel Solutions",
+        "description": "Deploy our full analytical suite under your own brand. Deliver elite sports intelligence without the cost or complexity of building the infrastructure."
+      }
+    ]
+  },
+  "videoSection": {
+    "header": "Start Using Maven Today",
+    "youtubeId": ""
+  }
+}
