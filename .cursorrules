@@ -1,0 +1,22 @@
+# Cursor AI project coding rules
+# These rules guide how the AI should write, edit, and refactor code.
+
+
+rules:
+  - match: "*.tsx"
+    content:
+    # --- JC ---
+      - "When using MUI Typography, don't include any sx for line-height or font size. Let the typography variants in the theme file do that"
+      - "Never use hex color codes, look in the theme file for appropriate color or palette definition. If that fails, use an  MUI color imports like blue[500], purple[100], etc."
+      - "if doing inline styling use MUI code sx prop."
+      - "if somehow use hex colors, leave an inline comment saying that this needs to be changed later."
+      - "when doing spacing (margin, padding), use MUI code such as px, py, mx, my, pl, ml, etc."
+      - "when generating a lot of code in one file, inline comments to sections to make it easier to visually parse and understand after the fact"
+    # --- Figma MCP ---  
+      - "Use design fidelity to drive structure, but do not carry over unnecessary Figma artefacts (hidden layers, comments, layout guides) into code."
+      - "Ask the developer/user in the prompt when encountering ambiguous or multiple design variants rather than guessing."
+      - "Use flex/stack layout constructs (e.g., MUI’s <Stack> or <Box display='flex'>) for frame layout rather than absolute positioning where possible."
+    # --- Other ---  
+      - "Don't use deprecated MUI code like paperprop, etc."
+
+
